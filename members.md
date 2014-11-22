@@ -3,9 +3,9 @@
 简短的成员介绍
 
 
-### SpaceXploration
+### ProtossProbe
 
-**关键词**：太空探索，火星移民，科幻，After Effects
+**关键词**：太空探索，火星移民，科幻，小行星采矿
 
 ### 章鱼喵
 
